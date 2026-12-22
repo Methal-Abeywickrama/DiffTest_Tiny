@@ -1,0 +1,39 @@
+# Build directories
+build/
+obj_dir/
+
+# Simulation & waveforms (iverilog, vvp, verilator, gtkwave)
+*.vvp
+simvvp
+*.vcd
+*.fst
+*.gtkw
+
+# Synthesis, Place & Route, and Bitstreams (yosys, nextpnr, gowin_pack)
+*.json
+*.fs
+*.bin
+*.bit
+*.asc
+*.rpt
+*.log
+
+# RISC-V firmware build artifacts
+*.o
+*.elf
+*.map
+*.lst
+
+# Editor & OS temporary files
+*.swp
+*~
+.DS_Store
+
+# Lesson worksheets & local Python venv (kept local in workspace)
+worksheets/
+.venv/
+
+# SymbiYosys formal verification build directories
+*_bmc/
+*_cover/
+*_prove/
